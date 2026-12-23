@@ -23,3 +23,4 @@ Click, upgrade, and climb your way through **Venus Clicker**.
 ## 🔗 Links
 * **Website:** https://venus-spaces.online
 * **YouTube:** `@VenusSpaces`
+* **Discord:** discord.gg/zBH95hVEsY
